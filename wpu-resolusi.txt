@@ -2,5 +2,6 @@ WPU RESOLUSI
 - aaaaaaaaa
 - bbbbbbbbb
 - ccccccccc
-- ddddddddd
 - eeeeeeeee
+- fffffffff
+- ggggggggg
